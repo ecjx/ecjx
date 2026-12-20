@@ -1,4 +1,4 @@
-"""Render the profile banner, a terminal typing two commands, as a looping GIF.
+"""Render the profile banner, a terminal typing a few commands, as a looping GIF.
 
 Run: uv run --no-project --with pillow python make_banner.py banner.gif
 """
@@ -7,9 +7,9 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 SCALE = 2
-WIDTH, HEIGHT = 800, 210
+WIDTH = 800
 TITLE_BAR = 34
-PAD_X, PAD_TOP, LINE_H = 24, 22, 30
+PAD_X, PAD_TOP, PAD_BOTTOM, LINE_H = 24, 22, 34, 30
 FONT_SIZE = 18
 FONT_DIR = Path.home() / "Library/Fonts"
 
@@ -23,7 +23,13 @@ TITLE = (110, 118, 129)
 DOTS = [(255, 95, 86), (255, 189, 46), (39, 201, 63)]
 
 TYPE_MS, BLINK_MS, OUTPUT_PAUSE_MS, END_BLINKS = 70, 530, 350, 8
-SESSION = [("whoami", "edwin"), ("cat ~/.plan", "games that crash, and tools that tell me why")]
+SESSION = [
+    ("whoami", "edwin"),
+    ("cat ~/.plan", "games that crash, and tools that tell me why"),
+    ("head ~/.goal", "shipping games eventually. building tools until then."),
+]
+# Each command takes two rows, its line and its output, then one more for the idle prompt.
+HEIGHT = TITLE_BAR + PAD_TOP + LINE_H * 2 * len(SESSION) + PAD_BOTTOM
 PROMPT_TEXT = "❯ "
 
 

@@ -1,4 +1,4 @@
-<img src="assets/banner.gif" alt="A terminal types whoami, answering edwin, then cat ~/.plan, answering: games that crash, and tools that tell me why" width="800">
+<img src="assets/banner.gif" alt="A terminal types whoami, answering edwin, then cat ~/.plan, answering: games that crash, and tools that tell me why; then head ~/.goal, answering: shipping games eventually. building tools until then." width="800">
 
 ### Hi, I'm Edwin 👋
 
