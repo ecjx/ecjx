@@ -23,7 +23,7 @@ TITLE = (110, 118, 129)
 DOTS = [(255, 95, 86), (255, 189, 46), (39, 201, 63)]
 
 TYPE_MS, BLINK_MS, OUTPUT_PAUSE_MS, END_BLINKS = 70, 530, 350, 8
-SESSION = [("whoami", "edwin"), ("cat ~/.plan", "games and tools")]
+SESSION = [("whoami", "edwin"), ("cat ~/.plan", "games that crash, and tools that tell me why")]
 PROMPT_TEXT = "❯ "
 
 
